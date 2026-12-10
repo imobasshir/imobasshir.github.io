@@ -17,4 +17,4 @@ This is a personal portfolio website for Mobasshir Imam, a Frontend Developer wi
 
 ## How to use
 
-Simply open the `index.html` file in your web browser.
+Simply open the `index.html` file in your web browser. 
